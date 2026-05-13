@@ -12,6 +12,7 @@
 
 html{
     font-size: 62.5%;
+    scroll-behavior: smooth;
 }
 
 body{
@@ -35,6 +36,13 @@ header{
     justify-content: space-between;
     align-items: center;
     z-index: 100;
+}
+
+footer{
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.4rem;
+    color: #ccc;
 }
 
 .logo{
